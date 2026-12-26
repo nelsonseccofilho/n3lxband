@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N3LX — Rock autoral ao vivo | Shows em Caçapava e região</title>
+<meta name="description" content="Conheça o rock autoral de Nelson Secco. Shows solo com bases ou com banda completa. Consulte datas e solicite um orçamento saindo de Caçapava, SP.">
+<meta name="theme-color" content="#100f0e"><link rel="icon" href="assets/icon.png">
+<link rel="preload" href="assets/nelson-1.webp" as="image"><link rel="stylesheet" href="style.css">
+<script defer src="config.js"></script><script defer src="main.js"></script></head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+<symbol id="wa" viewBox="0 0 24 24"><path d="M3 21l1.35-4.67a9.4 9.4 0 1 1 3.43 3.55Z"/><path stroke="none" fill="currentColor" d="M8 6.6q-.8 0-1.25 1.1c-1.3 3.05 3.5 8.6 7.8 9.3 2.1.3 3.2-1.5 3-2.6l-2.9-1.45q-.4-.2-.8.35l-.9 1c-1.5-.6-3.1-2.2-3.6-3.5l.9-1.2q.2-.3 0-.7l-1-2.25Z"/></symbol>
+<symbol id="yt" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M2 5.8Q4 4 12 4t10 1.8q1 1 1 6.2t-1 6.2Q20 20 12 20T2 18.2Q1 17 1 12t1-6.2M10 8.3v7.4l6.2-3.7Z"/></symbol>
+<symbol id="ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol id="map" viewBox="0 0 24 24"><path d="M2 5l6-2 8 2 6-2v16l-6 2-8-2-6 2zm6-2v16m8-14v16"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 12-7 12s-7-7-7-12a7 7 0 0 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+</svg>
+<a class="skip" href="#shows">Pular para os shows</a>
+<header><div class="wrap top"><a class="logo" href="#inicio" aria-label="N3LX, início">N3LX</a>
+<nav id="menu" aria-label="Principal"><a href="#projeto">O projeto</a><a href="#shows">Shows</a><a href="#tecnica">Mapa de palco</a><a href="#musica">Música</a><a href="#midia">Na mídia</a></nav>
+<div class="tools"><a class="network" data-link="instagram" aria-label="Instagram"><svg><use href="#ig"/></svg></a><a class="network" data-link="youtube" aria-label="YouTube"><svg><use href="#yt"/></svg></a>
+<a class="btn outline" href="#shows">Contratar <svg class="out"><use href="#arrow"/></svg></a>
+<button id="toggle" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button></div>
+</div></header>
+<main>
+<section id="inicio" aria-roledescription="carrossel" aria-label="N3LX ao vivo">
+<div class="scenery"><img id="art" class="portrait" src="assets/nelson-1.webp" alt="Nelson Secco tocando guitarra branca no ensaio" fetchpriority="high"></div>
+<div class="wrap hero"><div class="intro">
+<div class="kicker">Rock autoral em português</div>
+<h1>Uma vida em<br><em>canções.</em></h1>
+<p>Nelson Secco ao vivo, em formato solo ou com banda completa.</p>
+<div class="actions"><a class="btn primary contact" href="#contato"><svg><use href="#wa"/></svg><span>Contratar pelo WhatsApp</span></a>
+<a class="btn glass" data-link="youtube"><svg><use href="#yt"/></svg>Ouvir no YouTube</a></div>
+</div>
+<div class="base"><a href="#projeto" class="explore"><svg><use href="#arrow"/></svg>Conheça o projeto</a>
+<div class="carousel" role="group" aria-label="Fotos e artes da saga"><div aria-live="polite" aria-atomic="true"><small id="chapter">Nos ensaios</small><strong id="album">Nelson Secco</strong></div>
+<button id="playHero" aria-label="Pausar carrossel de abertura" aria-controls="art"><svg><path stroke-width="3.5" d="M8 5v14M16 5v14"/></svg></button><button id="prev" aria-label="Imagem anterior"><svg><use href="#arrow"/></svg></button><button id="next" aria-label="Próxima imagem"><svg><use href="#arrow"/></svg></button></div></div>
+</div></section>
+<section id="projeto" class="wrap section split"><div><div class="kicker">O projeto</div><h2>N3LX <em>Saga</em></h2></div>
+<div><p class="lead">Sou Nelson Secco. Escrevo sobre as casas que deixei, as pessoas que ficaram e o que aprendi quando precisei recomeçar.</p><p>No N3LX, conto essa história em capítulos de rock alternativo e grunge. No palco, canto e toco guitarra nas duas formações. Também sou guitarrista da banda <strong>Alpha Monkey</strong>.</p></div></section>
+<section id="shows" class="band"><div class="wrap section"><div class="kicker">Shows ao vivo</div><h2>Escolha a <em>formação</em></h2><div class="cards">
+<article><div class="meta">1 músico <b>·</b> 60 min de show</div><h3>N3LX Solo</h3><p>Voz e guitarra ao vivo. As bases gravadas (VS) trazem a segunda guitarra, o baixo e a bateria para um palco compacto.</p>
+<label class="vs" for="operador">Quem controla as bases?</label><select id="operador"><option value="solo">Nelson no palco</option><option value="solo-tecnico">Técnico de VS</option></select><a class="tech" href="#tecnica" data-map="solo"><svg><use href="#map"/></svg>Ver mapa desta opção</a><div class="price" id="soloPrice">Diária sob consulta</div>
+<a class="btn primary contact" data-show="solo" href="#contato"><svg><use href="#wa"/></svg><span>Consultar show solo</span></a></article>
+<article><div class="meta">4 músicos <b>·</b> 60 min de show</div><h3>N3LX Banda</h3><p>Nelson na voz e guitarra, acompanhado por guitarra auxiliar, baixo e bateria. Os quatro músicos ouvem as bases (VS) e o clique nos fones.</p><p class="side">O guitarrista auxiliar fica sempre à direita de Nelson, de frente para o público.</p>
+<a class="tech" href="#tecnica" data-map="banda"><svg><use href="#map"/></svg>Ver mapa da banda</a><div class="price" id="bandaPrice">Diária sob consulta</div>
+<a class="btn primary contact" data-show="banda" href="#contato"><svg><use href="#wa"/></svg><span>Consultar banda completa</span></a></article>
+</div>
+<h3 class="daily">O que a diária cobre</h3>
+<p>Os 60 minutos são o tempo de palco. A diária cobre a equipe desde a saída de Caçapava (SP) até o retorno. Você recebe um valor fechado para o seu evento.</p>
+<ul><li>Translado de ida e volta com os instrumentos</li><li>Montagem e passagem de som</li><li>Cachês e 60 minutos de apresentação</li><li>Água e alimentação da equipe</li><li>Desmontagem</li></ul>
+<p>O orçamento considera a formação, a operação das bases, a distância e os horários. Se houver espera prolongada, hospedagem ou show estendido, combinamos esses custos antes de fechar a data.</p></div></section>
+<section id="tecnica" class="wrap section"><div class="kicker">Para a produção</div><h2>Mapa de <em>palco</em></h2>
+<p>Pedimos ao local sistema de som para o público (PA), mesa, técnico, microfones, energia e uma saída auxiliar para o retorno sem fio M-VAVE WP-12. O VS e o clique chegam à mesa em canais separados. O público ouve a apresentação ao vivo e o VS. O clique vai exclusivamente para os fones.</p>
+<p class="voltage"><b>Energia elétrica</b> · Antes da montagem, a casa deve informar a tensão das tomadas do palco (110 V, 127 V ou 220 V). Se houver mais de uma tensão, identificar cada ponto.</p>
+<div class="tabs" role="group" aria-label="Formação no mapa"><button data-map="solo" aria-pressed="true">Solo · Nelson no controle</button><button data-map="solo-tecnico" aria-pressed="false">Solo · Técnico de VS</button><button data-map="banda" aria-pressed="false">Banda completa</button></div>
+<div id="stage" aria-live="polite"></div>
+<details><summary>Ligação em linha ou com amplificadores</summary>
+<p>Guitarras, baixo e bases podem ir em linha para a mesa. A saída auxiliar da mesa alimenta a entrada P2 (3,5 mm) do transmissor M-VAVE WP-12. Confirmamos com a casa o cabo ou adaptador e os retornos necessários para cada formação.</p>
+<p>Também podemos levar amplificadores ou usar os da casa, mediante acordo. Para a guitarra de Nelson, basta uma caixa passiva de 8 ou 16 Ω compatível com o MOOER Baby Bomb. Com amplificadores, a casa microfona as caixas para o PA.</p></details>
+</section>
+<section id="musica" class="band"><div class="section wrap"><div class="kicker">Discografia</div><div class="records" role="region" aria-roledescription="carrossel" aria-label="Discografia N3LX">
+<div class="recordHead"><h2>Ouça o <em>N3LX</em></h2>
+<div class="carousel controls"><span id="range"></span>
+<button id="playDiscs" aria-controls="discs" aria-label="Pausar carrossel"></button>
+<button id="prevDisc" aria-controls="discs" aria-label="Álbum anterior"><svg style="transform:rotate(180deg)"><use href="#arrow"/></svg></button>
+<button id="nextDisc" aria-controls="discs" aria-label="Próximo álbum"><svg><use href="#arrow"/></svg></button>
+</div></div>
+<div class="albums" id="discs"></div></div>
+<div class="actions"><a class="btn primary" data-link="saga"><svg><use href="#yt"/></svg>Ouvir a saga no YouTube</a>
+<a class="btn glass" data-link="soundcloud" hidden>SoundCloud <i>Acesso antecipado</i></a>
+<a class="btn glass" data-link="spotify" hidden>Spotify</a><a class="btn glass" data-link="apple" hidden>Apple Music</a></div>
+<p id="early">As novas músicas chegam primeiro ao SoundCloud, antes do lançamento nas demais plataformas.</p></div></section>
+<section id="midia" class="wrap section">
+<div class="kicker">Na mídia</div><h2>Na rádio e nas <em>resenhas</em></h2>
+<div class="press">
+<div class="reviews"><h3>Esse Som</h3><p>O perfil <a href="https://www.instagram.com/essesom.ofc/" target="_blank" rel="noopener noreferrer">@essesom.ofc</a> publicou resenhas sobre meu trabalho autoral no N3LX e sobre a Alpha Monkey, banda em que toco guitarra.</p>
+<a class="review" target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/p/DhD-9tLAAVo/"><svg><use href="#ig"/></svg>Ler resenha do N3LX<svg class="out"><use href="#arrow"/></svg></a>
+<a class="review" target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/p/DdrpN0fp0Yo/"><svg><use href="#ig"/></svg>Ler resenha da Alpha Monkey<svg class="out"><use href="#arrow"/></svg></a>
+</div>
+<div class="radio"><a href="https://www.youtube.com/watch?v=9Zu-r66o6EY" target="_blank" rel="noopener noreferrer" class="watch">
+<div class="thumbnail"><img src="assets/nelson-3.webp" alt="" width="1068" height="1600"><span><svg><use href="#yt"/></svg>Assistir no YouTube</span></div>
+<h3>Alpha Monkey no Talk &amp; Show</h3></a>
+<p>Participei do programa ao vivo com a Alpha Monkey na <a target="_blank" rel="noopener noreferrer" href="https://stereovale.com.br/">Rádio Stereo Vale 103,9 FM</a>, em 28 de agosto de 2026.</p></div></div></section>
+<section id="contato" class="wrap section"><div class="kicker">Contratação</div><h2>Vamos falar do <em>seu evento?</em></h2>
+<p>Envie a data, a cidade, o local, o horário e o público estimado. Fale diretamente comigo para consultar a agenda e o valor da diária.</p>
+<div class="actions"><a class="btn primary contact"><svg><use href="#wa"/></svg><span>Falar com Nelson</span></a><a data-link="instagram" class="tech"><svg><use href="#ig"/></svg>@nelsonsecco</a></div>
+</section></main>
+<footer><div class="wrap"><a href="#inicio" class="logo">N3LX</a><span><svg><use href="#pin"/></svg>Caçapava, SP</span><a href="#inicio">Voltar ao início ↑</a></div></footer>
+<a class="btn primary contact float"><svg><use href="#wa"/></svg><span>Contratar pelo WhatsApp</span></a>
+</body></html>
+
