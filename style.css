@@ -37,7 +37,7 @@ h2{font-size:clamp(46px,5vw,77px);margin:22px 0 30px}.lead{font-size:clamp(25px,
 article{background:linear-gradient(135deg,#25231f,#161615);padding:clamp(25px,3.2vw,50px);border:1px solid #edbb7044;border-radius:12px;display:flex;flex-direction:column;align-items:flex-start}
 .meta,.price{font-size:12px;gap:10px;letter-spacing:.12em}.meta b{font-size:18px}
 h3{font-size:clamp(36px,3.4vw,54px);margin:16px 0}.tech{gap:10px;color:var(--gold);font-weight:600;font-size:15px;min-height:44px}.tech:hover{text-decoration:underline}
-article p{margin-bottom:20px}article .tech{margin-top:auto}.price{border-top:1px solid var(--line);width:100%;padding:24px 0 16px;margin-top:20px;color:var(--paper)}article .btn{width:100%}
+article p{margin-bottom:20px}article .tech{margin-top:auto}article .vs{margin-top:auto}article select+.tech{margin-top:0}article h3{font-size:clamp(32px,3.25vw,50px)}.price{border-top:1px solid var(--line);width:100%;padding:24px 0 16px;margin-top:20px;color:var(--paper)}article .btn{width:100%}
 .daily{margin-top:60px;font-size:36px}ul{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px 30px;margin:28px 0}
 li{display:flex;gap:10px;color:var(--paper)}li:before{content:'✓';color:var(--gold)}
 .tabs{gap:8px;margin:32px 0 16px}.tabs button{font-size:15px;border-radius:6px;border:1px solid var(--line);padding:10px 19px}
@@ -60,7 +60,7 @@ nav{display:none;position:absolute;inset:100% 0 auto;background:#101011;padding:
 @media(max-width:560px){.actions .btn{width:100%}.actions{margin-top:23px}.btn{min-height:49px}.scenery img{height:70%;mask-image:linear-gradient(black 58%,transparent);object-position:44% 23%}.hero{min-height:max(740px,96svh)}.intro{padding-top:285px}h2{font-size:43px}.tools{gap:8px}footer .wrap{font-size:12px}footer .logo{font-size:25px}}
 @media(min-width:801px){.scenery img{width:65%;margin-left:35%}h1{font-size:clamp(65px,7.2vw,115px)}}
 details{margin-top:28px;border-block:1px solid var(--line);padding:18px 0}summary{cursor:pointer;color:var(--gold);font-weight:600}
-details p,#early-stage{margin-top:14px}#early-stage{font-size:15px;color:#b9b3ac}
+details p,.routing{margin-top:14px}.routing strong{color:var(--paper)}#stage .routing{font-size:16px}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}
 
 

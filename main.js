@@ -106,8 +106,10 @@ const number=cfg.whatsapp.replace(/\D/g,'');
 const hasPhone=/^55\d{10,11}$/.test(number);
 function setContact(a){
   const type=a.dataset.show;
-  const show=type==='solo'?($('#operador').value==='solo'?'o show solo com o próprio Nelson no controle das bases':'o show solo com técnico de VS'):type==='banda'?'o show com banda completa':'um show do N3LX';
-  const message='Olá, Nelson! Vi o site do N3LX e gostaria de consultar a data e o valor da diária para '+show+'.\n\nData e horário: \nCidade e local: \nTipo de evento: \nPúblico estimado: \nTensão no palco (110 V, 127 V ou 220 V, se já souber): ';
+  const show = type==='solo'
+    ? ($('#operador').value==='solo' ? 'o show solo com você no controle do VS' : 'o show solo com técnico de VS')
+    : type==='banda' ? 'o show com banda completa' : 'um show do N3LX';
+  const message='Olá, Nelson! Gostaria de consultar a disponibilidade e o valor da diária para '+show+'.\n\nData e horário: \nCidade e local: \nTipo de evento: \nPúblico estimado: ';
   if(hasPhone) external(a,'https://wa.me/'+number+'?text='+encodeURIComponent(message));
   else {
     a.querySelector('use').setAttribute('href','#ig');
@@ -135,10 +137,28 @@ function stage(type){
     $('article a[data-map^="solo"]').dataset.map=type;
     setContact($('[data-show=solo]'));
   }
-  const title=solo?(operator?'Solo com técnico de VS':'Solo com operação do Nelson'):'Banda completa';
-  const text=solo?(operator?'Um técnico de VS opera as bases na lateral do palco, com visão direta de Nelson. A produção confirma quem fornece esse profissional, separado do técnico de som da casa.':'Nelson dispara e pausa as bases sem sair do microfone. O computador fica em suporte firme ao alcance da mão, sem interferir nos movimentos da guitarra. A casa mantém o técnico de som.'):'Nelson ao centro, de frente para o público. A guitarra auxiliar fica sempre à direita de Nelson (à esquerda no desenho). Baixo do outro lado e bateria ao fundo.';
+  const title=solo?(operator?'Solo com técnico de VS':'Solo com Nelson no controle do VS'):'Banda completa';
+  const position=solo
+    ? (operator
+      ? 'O técnico de VS dispara as bases de estúdio na lateral do palco, com visão direta de Nelson. A produção combina quem fornece esse profissional. A casa mantém o técnico de som.'
+      : 'Nelson controla as bases de estúdio sem sair do microfone. O computador e a interface ficam ao alcance da mão, em suporte firme e com espaço para tocar guitarra. A casa fornece o técnico de som.')
+    : 'Nelson fica ao centro, de frente para a plateia. O segundo guitarrista fica sempre à direita de Nelson, à esquerda de quem vê o show. O baixista ocupa o lado oposto e o baterista fica ao fundo.';
+  const front=solo
+    ? 'Voz e guitarra ao vivo, com segunda guitarra, baixo e bateria gravados em estúdio.'
+    : 'Voz, duas guitarras, baixo e bateria ao vivo. Do VS, só os efeitos sonoros chegam ao público.';
+  const phones=solo
+    ? 'Nelson ouve as bases e o clique do metrônomo nos fones.'
+    : 'Os quatro músicos ouvem os efeitos do VS e o clique do metrônomo nos fones. Prever um receptor por músico ou complementar com fones da casa.';
   all('button[data-map]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.map===type)));
-  $('#stage').innerHTML='<img src="assets/'+type+'.svg" alt="Mapa visto da plateia. VS para o PA e o AUX. Clique só para o AUX dos fones. '+text+'"><div><h3>'+title+'</h3><p>'+text+'</p><p id="early-stage"><strong>M-VAVE WP-12</strong> · '+(solo?'Nelson recebe VS e clique juntos nos fones. O clique fica fora do PA.':'Os quatro músicos precisam ouvir VS e clique juntos nos fones. A mesa envia ambos pelo AUX. Se faltar algum receptor, a casa complementa o retorno por fones com os dois sinais.')+'</p><a class="tech" href="N3LX-'+type+'.pdf" download="N3LX-'+type+'.pdf"><svg><use href="#down"/></svg>Baixar mapa e ficha técnica (PDF)</a></div>';
+  $('#stage').innerHTML=`
+    <img src="assets/${type}.svg" alt="${title}. Vista da plateia e conexões da interface de áudio com a mesa, o PA e os fones.">
+    <div>
+      <h3>${title}</h3>
+      <p>${position}</p>
+      <p class="routing"><strong>Som do público</strong> · ${front}</p>
+      <p class="routing"><strong>Retorno M-VAVE WP-12</strong> · ${phones}</p>
+      <a class="tech" href="N3LX-${type}.pdf" download="N3LX-${type}.pdf"><svg><use href="#down"/></svg>Baixar mapa e ficha técnica (PDF)</a>
+    </div>`;
 }
 all('[data-map]').forEach(b=>b.addEventListener('click',()=>stage(b.dataset.map)));
 $('#operador').onchange=e=>stage(e.target.value);
