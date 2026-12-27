@@ -18,14 +18,14 @@
 </svg>
 <a class="skip" href="#shows">Pular para os shows</a>
 <header><div class="wrap top"><a class="logo" href="#inicio" aria-label="N3LX, início">N3LX</a>
-<nav id="menu" aria-label="Principal"><a href="#projeto">O projeto</a><a href="#shows">Shows</a><a href="#tecnica">Mapa de palco</a><a href="#musica">Música</a><a href="#midia">Na mídia</a></nav>
+<nav id="menu" aria-label="Principal"><a href="#projeto">O projeto</a><a href="#shows">Shows</a><a href="#tecnica">Mapa de palco</a><a href="#musica">Música</a><a href="#midia">Na mídia</a><a class="kit" href="N3LX-Press-Kit-26-27.pdf" download aria-label="Baixar press kit em PDF">Press kit <svg aria-hidden="true"><use href="#down"/></svg></a></nav>
 <div class="tools"><a class="network" data-link="instagram" aria-label="Instagram"><svg><use href="#ig"/></svg></a><a class="network" data-link="youtube" aria-label="YouTube"><svg><use href="#yt"/></svg></a>
 <a class="btn outline" href="#shows">Contratar <svg class="out"><use href="#arrow"/></svg></a>
 <button id="toggle" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button></div>
 </div></header>
 <main>
 <section id="inicio" aria-roledescription="carrossel" aria-label="N3LX ao vivo">
-<div class="scenery"><img id="art" class="portrait" src="assets/nelson-1.webp" alt="Nelson Secco tocando guitarra branca no ensaio" fetchpriority="high"></div>
+<div class="scenery"><img class="portrait" src="assets/nelson-1.webp" alt="" fetchpriority="high"></div>
 <div class="wrap hero"><div class="intro">
 <div class="kicker">Rock autoral em português</div>
 <h1>Uma vida em<br><em>canções.</em></h1>
@@ -34,11 +34,27 @@
 <a class="btn glass" data-link="youtube"><svg><use href="#yt"/></svg>Ouvir no YouTube</a></div>
 </div>
 <div class="base"><a href="#projeto" class="explore"><svg><use href="#arrow"/></svg>Conheça o projeto</a>
-<div class="carousel" role="group" aria-label="Fotos e artes da saga"><div aria-live="polite" aria-atomic="true"><small id="chapter">Nos ensaios</small><strong id="album">Nelson Secco</strong></div>
-<button id="playHero" aria-label="Pausar carrossel de abertura" aria-controls="art"><svg><path stroke-width="3.5" d="M8 5v14M16 5v14"/></svg></button><button id="prev" aria-label="Imagem anterior"><svg><use href="#arrow"/></svg></button><button id="next" aria-label="Próxima imagem"><svg><use href="#arrow"/></svg></button></div></div>
+<div class="carousel" role="group" aria-label="Fotos e artes da saga"><div aria-live="off"><small id="chapter">Nos ensaios</small><strong id="album">Nelson Secco</strong></div>
+<button id="prev" aria-label="Imagem anterior"><svg><use href="#arrow"/></svg></button><button id="next" aria-label="Próxima imagem"><svg><use href="#arrow"/></svg></button></div></div>
 </div></section>
-<section id="projeto" class="wrap section split"><div><div class="kicker">O projeto</div><h2>N3LX <em>Saga</em></h2></div>
-<div><p class="lead">Sou Nelson Secco. Escrevo sobre as casas que deixei, as pessoas que ficaram e o que aprendi quando precisei recomeçar.</p><p>No N3LX, conto essa história em capítulos de rock alternativo e grunge. No palco, canto e toco guitarra nas duas formações. Também sou guitarrista da banda <strong>Alpha Monkey</strong>.</p></div></section>
+<section id="projeto" class="wrap section split">
+  <div>
+    <div class="kicker">O projeto</div>
+    <h2>N3LX <em>Saga</em></h2>
+    <p class="lead">N3LX é o projeto musical autoral de Nelson Secco Filho, que transforma histórias vividas em rock cantado em português.</p>
+  </div>
+  <div class="story">
+    <p>A N3LX SAGA é uma autobiografia musical em constante construção. Cada álbum representa um capítulo, cada canção guarda uma memória e cada letra carrega fragmentos de uma história real.</p>
+    <p>Entre ruínas e horizontes, amores e despedidas, ansiedade e fé, perdas e recomeços, a música se tornou uma forma de compreender o passado, atravessar o presente e descobrir o que ainda está por vir.</p>
+    <p>Com influências do rock alternativo, grunge e post-grunge, o projeto reúne guitarras intensas, melodias emocionais e letras profundamente pessoais.</p>
+    <p>Aqui você encontra as <a href="#musica">músicas com letras</a> para acompanhar, cantar e, quem sabe, reconhecer um pouco da sua própria história.</p>
+    <p>Recomendo ouvir os capítulos em ordem cronológica para conhecer toda a trajetória.</p>
+    <div class="signature">
+      <p>N3LX SAGA — Uma vida em canções.</p>
+      <p><em>Enquanto houver vida, haverá novos capítulos.</em></p>
+    </div>
+  </div>
+</section>
 <section id="shows" class="band"><div class="wrap section"><div class="kicker">Shows ao vivo</div><h2>Escolha a <em>formação</em></h2><div class="cards">
 <article><div class="meta">1 músico <b>·</b> 60 min de show</div><h3>N3LX Solo</h3><p>Voz e guitarra ao vivo. As bases gravadas (VS) trazem a segunda guitarra, o baixo e a bateria para um palco compacto.</p>
 <label class="vs" for="operador">Quem controla as bases?</label><select id="operador"><option value="solo">Nelson no palco</option><option value="solo-tecnico">Técnico de VS</option></select><a class="tech" href="#tecnica" data-map="solo"><svg><use href="#map"/></svg>Ver mapa desta opção</a><div class="price" id="soloPrice">Diária sob consulta</div>
@@ -60,20 +76,17 @@
 <p>Guitarras, baixo e bases podem ir em linha para a mesa. A saída auxiliar da mesa alimenta a entrada P2 (3,5 mm) do transmissor M-VAVE WP-12. Confirmamos com a casa o cabo ou adaptador e os retornos necessários para cada formação.</p>
 <p>Também podemos levar amplificadores ou usar os da casa, mediante acordo. Para a guitarra de Nelson, basta uma caixa passiva de 8 ou 16 Ω compatível com o MOOER Baby Bomb. Com amplificadores, a casa microfona as caixas para o PA.</p></details>
 </section>
-<section id="musica" class="band"><div class="section wrap"><div class="kicker">Discografia</div><div class="records" role="region" aria-roledescription="carrossel" aria-label="Discografia N3LX">
-<div class="recordHead"><h2>Ouça o <em>N3LX</em></h2>
-<div class="carousel controls"><span id="range"></span>
-<button id="playDiscs" aria-controls="discs" aria-label="Pausar carrossel"></button>
-<button id="prevDisc" aria-controls="discs" aria-label="Álbum anterior"><svg style="transform:rotate(180deg)"><use href="#arrow"/></svg></button>
-<button id="nextDisc" aria-controls="discs" aria-label="Próximo álbum"><svg><use href="#arrow"/></svg></button>
-</div></div>
-<div class="albums" id="discs"></div></div>
+<section id="musica" class="band"><div class="section wrap"><div class="kicker">Discografia</div>
+<h2>Ouça o <em>N3LX</em></h2>
+<div class="albums" id="discs"></div>
 <div class="actions"><a class="btn primary" data-link="saga"><svg><use href="#yt"/></svg>Ouvir a saga no YouTube</a>
 <a class="btn glass" data-link="soundcloud" hidden>SoundCloud <i>Acesso antecipado</i></a>
 <a class="btn glass" data-link="spotify" hidden>Spotify</a><a class="btn glass" data-link="apple" hidden>Apple Music</a></div>
 <p id="early">As novas músicas chegam primeiro ao SoundCloud, antes do lançamento nas demais plataformas.</p></div></section>
 <section id="midia" class="wrap section">
-<div class="kicker">Na mídia</div><h2>Na rádio e nas <em>resenhas</em></h2>
+<div class="kicker">Na mídia</div>
+<div class="media-head"><h2>Na rádio e nas <em>resenhas</em></h2>
+<a class="btn glass" href="N3LX-Press-Kit-26-27.pdf" download><svg aria-hidden="true"><use href="#down"/></svg>Baixar press kit <small>PDF · 2,3 MB</small></a></div>
 <div class="press">
 <div class="reviews"><h3>Esse Som</h3><p>O perfil <a href="https://www.instagram.com/essesom.ofc/" target="_blank" rel="noopener noreferrer">@essesom.ofc</a> publicou resenhas sobre meu trabalho autoral no N3LX e sobre a Alpha Monkey, banda em que toco guitarra.</p>
 <a class="review" target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/p/DhD-9tLAAVo/"><svg><use href="#ig"/></svg>Ler resenha do N3LX<svg class="out"><use href="#arrow"/></svg></a>
